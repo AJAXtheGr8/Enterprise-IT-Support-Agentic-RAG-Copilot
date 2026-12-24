@@ -1,5 +1,7 @@
 # Enterprise IT Support Agentic RAG Copilot
 
+> **Attribution:** This project is based on the open-source [Enterprise IT Support Agentic RAG Copilot](https://github.com/entbappy/Enterprise-IT-Support-Agentic-RAG-Copilot) by [entbappy](https://github.com/entbappy), released under the Apache License 2.0 (see `LICENSE`). Credit for the original design, tutorial, and implementation goes entirely to the original author.
+
 An end-to-end **Forward Deployed Engineer (FDE) project** that turns a notebook-style Agentic RAG workflow into a deployable internal product using **LangGraph, FastAPI, Pinecone, Groq, Tavily, HTML, CSS, and JavaScript**.
 
 ---
